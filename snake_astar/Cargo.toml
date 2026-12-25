@@ -1,0 +1,12 @@
+[package]
+name = "snake_astar"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+minifb = "0.28.0"
+rand = "0.10.0-rc.5"
+rayon = "1.11.0"
+ahash = "0.8.12"
+glam = "0.30.9"
+either = "1.15.0"
